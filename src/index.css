@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+  --color-primary: #C0392B;
+  --color-secondary: #D4AF37;
+  --color-dark: #0F0F0F;
+  --color-offwhite: #F4F4F4;
+  --color-muted: #A0A0A0;
+}
+
+@layer base {
+  body {
+    @apply bg-dark text-offwhite font-sans antialiased selection:bg-primary selection:text-white;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.text-reveal {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.magnetic-button {
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.glass-nav {
+  @apply bg-dark/80 backdrop-blur-md border-b border-white/5;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F0F0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #C0392B;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A03025;
+}
